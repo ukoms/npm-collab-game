@@ -1,5 +1,6 @@
 Walka jest turowa i zawsze zaczyna ten kto inicjuje walkę. nagrody są po walce (xp i nagrody). Są walki w których gracz umiera i nie pojawia się z powrotem w tym samym
-podejściu a są walki gdzie gracz pojawia się pokój wcześniej (quicksave, zazwyczaj przed trudną walką).
+podejściu a są walki gdzie gracz pojawia się pokój wcześniej (quicksave, zazwyczaj przed trudną walką). Mechanika ekwipunku: gracz posiada plecak na przedmioty i może
+niektóre przedmioty łaczyć ze sobą, np. kij można połączyć z paroma przedmiotami. 
 
 
 
