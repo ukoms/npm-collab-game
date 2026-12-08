@@ -4,7 +4,7 @@ podejściu a są walki gdzie gracz pojawia się pokój wcześniej (quicksave, za
 
 
 1. Budzisz się w starej piwnicy
-2.Możesz porozmawiać ze szczurem (szczur daje dostep do questa i opcjonalny samouczek) albo wyjsc z piwnicy po schodach do przedsionka
+2.Możesz porozmawiać ze szczurem (szczur daje dostep do questa i opcjonalny samouczek patrz 1.1) albo wyjsc z piwnicy po schodach do przedsionka
 3.W przedsionku mozesz probować zapalić światło (70% powodzenia) albo isc po ciemku (-5hp przez wpadanie na przedmioty)
 4.Po wyjsciu z przedsionka jesteś w głównmy holu dużego starego domu, na zewnątrz jest już ciemno. Możesz isc do góry po schodach albo do salonu (w salonie spotykasz
 wiecej szczurów ale sa to wściekłe szczury, możesz z nimi walczyć i pozyskac z nich przedmioty (gracz na start ma 25hp i 3 ataku oraz lv 1).
@@ -13,4 +13,15 @@ graczowi rosnie hp o 5 i atak o 1), dają one zęby szczura ze wścieklizną i m
 6. Jeżeli wybierzemy pójście na górę po schodach napotykamy ropuszego czarodzieja który jest o wiele za silny aby z nim walczyć więc możemy albo uciekać albo rozmawiać
 Jeżeli uciekniemy to wracamy na dół i mozemy zbierać przedmioty i levelować postać aby móc walczyć z czarodziejem. (czarodziej ma 50pkt życia i atakuje za 10 kulą ognia),
 czarodzieja można przekonać do przepuszczenia nas jeżeli na dole wybijemy wszystkie szczury z wścieklizną i nie pomożemy szczurowi z początku rozgrywki (podzial na frakcje, szczury i płazy)
-1.1 powrót
+
+
+1.1 Szczur Mędrzec ze startu gry oferuje ci kij oraz przejscie samouczka (Filip ogarnie bo tam musi byc dialog do przzeklikania), szczur daje ci questa na wybicie wszystkich
+szczurów z salonu, bo dopadła je wścieklizna, po wybiciu szczurów mozesz wrócic do tego szczura aby odebrać 12xp i kij (kij sam daje +2ataku a jezli połączymy go w 
+ekwipunku z zebami wsciekłego szczura to kij zamienia się w pałke nabitą zębami i daje +3 ataku i ma 20% szans na zatrucie przeciwnika zatrucie patrz efekty*)
+
+
+efekty*
+
+trucizna- zadaje 2 obrażeń co runde aż do końca walki, nie stackuje się
+
+
