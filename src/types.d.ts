@@ -1,3 +1,11 @@
+type Locale = {
+	name: string;
+	paths: string[];
+};
 interface GameData {
-    exit: boolean
+	state: "walk" | "fight" | "talk";
+	locale: Locale;
+	exit: boolean;
 }
+
+type GameMap = Locale[];
