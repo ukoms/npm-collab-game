@@ -2,9 +2,9 @@
   "name": "kocham-lesne-soboty",
   "version": "1.0.0",
   "description": "",
-  "main": "./src/index.ts",
+  "main": "./src/main.ts",
   "scripts": {
-    "start": "npx tsc && node ./build/index.js",
+    "start": "npx tsc && node ./build/main.js",
     "build": "npx tsc"
   },
   "repository": {
@@ -15,5 +15,8 @@
   "type": "module",
   "devDependencies": {
     "typescript": "^7.0.2"
+  },
+  "dependencies": {
+    "@clack/prompts": "^1.9.0"
   }
 }
