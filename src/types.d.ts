@@ -1,5 +1,12 @@
 type actionType = "walk" | "fight" | "talk";
 
+interface InputSelectGo {
+	type: "GO";
+	locale: keyof typeof mapData;
+}
+
+type InputSelect = InputSelectGo;
+
 type Character = {
 	name: string;
 	health: number;
@@ -21,8 +28,9 @@ type actionRecord = actionRecordWalk;
 interface GameData {
 	state: actionType;
 	locale: Locale;
-	actionHistory: actionRecord[];
 	exit: boolean;
+	actionHistory: actionRecord[];
+	inputHistory: InputSelect[];
 }
 
 type GameMap = Locale[];

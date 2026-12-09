@@ -15,6 +15,7 @@ const getDefaultGameObj = (): GameData => {
 		exit: false,
 		actionHistory: [],
 		locale: startLocale,
+		inputHistory: [],
 	};
 };
 
