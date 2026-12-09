@@ -9,10 +9,21 @@ export type menuData =
 			path: string;
 			data: GameData;
 	  };
+import mapData from "./assets/map.json" with { type: "json" };
+
+const START_LOCALE_NAME = "test1";
 
 const getDefaultGameObj = (): GameData => {
+	const startLocale = mapData[START_LOCALE_NAME];
+
+	if (!startLocale) {
+		throw new Error(`Start locale not found.`);
+	}
+
 	return {
+		state: "walk",
 		exit: false,
+		locale: startLocale,
 	};
 };
 
@@ -52,6 +63,7 @@ export default async function menu(): Promise<GameData> {
 			const saceContent = await readFile(savePath, "utf-8");
 			const gameData: GameData = JSON.parse(saceContent);
 			return gameData;
+
 		case "exit":
 		default:
 			return { ...getDefaultGameObj(), exit: true };
