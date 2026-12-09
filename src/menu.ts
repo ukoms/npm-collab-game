@@ -1,14 +1,13 @@
 import { select } from "@clack/prompts";
-import mapData from "../map.json" with { type: "json" };
+import mapData from "./assets/map.json" with { type: "json" };
 
 const START_LOCALE_NAME = "test1";
 
 const getDefaultGameObj = (): GameData => {
-	const startLocaleName = START_LOCALE_NAME;
-	const startLocale = mapData.find((data) => data.name === startLocaleName);
+	const startLocale = mapData[START_LOCALE_NAME];
 
 	if (!startLocale) {
-		throw new Error(`Locale ${startLocale} not found.`);
+		throw new Error(`Start locale not found.`);
 	}
 
 	return {
