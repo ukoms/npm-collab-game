@@ -1,3 +1,5 @@
+type actionType = "walk" | "fight" | "talk";
+
 type Character = {
 	name: string;
 	health: number;
@@ -8,9 +10,18 @@ type Locale = {
 	paths: string[];
 	characters: Character[];
 };
+
+interface actionRecordWalk {
+	type: "walk";
+	locate: string;
+}
+
+type actionRecord = actionRecordWalk;
+
 interface GameData {
-	state: "walk" | "fight" | "talk";
+	state: actionType;
 	locale: Locale;
+	actionHistory: actionRecord[];
 	exit: boolean;
 }
 

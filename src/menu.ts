@@ -13,6 +13,7 @@ const getDefaultGameObj = (): GameData => {
 	return {
 		state: "walk",
 		exit: false,
+		actionHistory: [],
 		locale: startLocale,
 	};
 };
