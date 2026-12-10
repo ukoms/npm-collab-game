@@ -1,13 +1,6 @@
 import { isCancel, outro, select } from "@clack/prompts";
 import mapData from "./assets/map.json" with { type: "json" };
 
-interface InputSelectGo {
-	type: "GO";
-	locale: keyof typeof mapData;
-}
-
-type InputSelect = InputSelectGo;
-
 export default async function input(gameObj: GameData) {
 	const { paths } = gameObj.locale;
 
@@ -28,13 +21,5 @@ export default async function input(gameObj: GameData) {
 		return;
 	}
 
-	const { type, locale } = optionSelected;
-
-	switch (type) {
-		case "GO":
-			const locateToGo = mapData[locale];
-			gameObj.locale = locateToGo;
-			outro();
-			break;
-	}
+	gameObj.inputHistory.push(optionSelected);
 }
