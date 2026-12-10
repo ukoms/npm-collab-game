@@ -1,4 +1,4 @@
-import { select } from "@clack/prompts";
+import { isCancel, select } from "@clack/prompts";
 import { readdir, readFile, mkdir } from "node:fs/promises";
 import path from "node:path";
 export type menuData =
@@ -46,7 +46,7 @@ export default async function menu(): Promise<GameData> {
 			const saveDir = "save_games";
 			await mkdir(saveDir, { recursive: true });
 			const files = await readdir(saveDir);
-			const saves = files.filter((file) => file.endWith(".json"));
+			const saves = files.filter((file) => file.endsWith(".json"));
 			if (saves.length === 0) {
 				console.log("Brak dostepnych zapisow gry");
 				return getDefaultGameObj();
